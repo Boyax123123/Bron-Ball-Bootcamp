@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="">Custom Applications</category>
+        <description>Lebron Basketball Bootcamp </description>
+        <device_type>browser</device_type>
+        <hint>Lebron Basketball Bootcamp </hint>
+        <name/>
+        <order/>
+        <roles>x_1604548_bronball.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 14:36:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b1f115bf53003210712879b0a0490ea8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Bron Ball Bootcamp</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Bron Ball Bootcamp" source="x_1604548_bronball">ebacc13f53003210712879b0a0490e5f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Bron Ball Bootcamp">ebacc13f53003210712879b0a0490e5f</sys_scope>
+        <sys_update_name>sys_app_application_b1f115bf53003210712879b0a0490ea8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 14:36:28</sys_updated_on>
+        <title>Bron Ball Bootcamp</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
